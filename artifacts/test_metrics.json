@@ -1,0 +1,11 @@
+{
+    "Model": "Random Forest",
+    "Threshold": 0.35,
+    "Accuracy": 0.9001677852348994,
+    "Precision": 0.7531914893617021,
+    "Recall": 0.7436974789915967,
+    "F1 Score": 0.7484143763213531,
+    "Balanced Accuracy": 0.8414504166446453,
+    "AUC": 0.9349708436833853,
+    "Business Cost": 363
+}

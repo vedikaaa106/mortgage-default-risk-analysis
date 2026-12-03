@@ -1,0 +1,42 @@
+{
+    "project": "Mortgage Default Risk Analysis",
+    "model_name": "Random Forest",
+    "target": "BAD",
+    "positive_class": 1,
+    "selected_threshold": 0.35,
+    "features": [
+        "LOAN",
+        "MORTDUE",
+        "VALUE",
+        "REASON",
+        "JOB",
+        "YOJ",
+        "DEROG",
+        "DELINQ",
+        "CLAGE",
+        "NINQ",
+        "CLNO",
+        "DEBTINC"
+    ],
+    "numerical_features": [
+        "LOAN",
+        "MORTDUE",
+        "VALUE",
+        "YOJ",
+        "DEROG",
+        "DELINQ",
+        "CLAGE",
+        "NINQ",
+        "CLNO",
+        "DEBTINC"
+    ],
+    "categorical_features": [
+        "REASON",
+        "JOB"
+    ],
+    "training_records": 3576,
+    "validation_records": 1192,
+    "test_records": 1192,
+    "random_state": 42,
+    "sklearn_version": "1.8.0"
+}
