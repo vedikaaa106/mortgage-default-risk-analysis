@@ -1,3 +1,10 @@
+import sys
+from pathlib import Path
+
+# Add project root to Python import path
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
+
 from fastapi.testclient import TestClient
 from backend.app import app
 
@@ -40,7 +47,6 @@ def test_prediction():
     }
 
     response = client.post("/predict", json=borrower)
-
     assert response.status_code == 200
 
     result = response.json()
